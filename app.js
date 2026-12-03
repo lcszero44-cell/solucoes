@@ -1,5 +1,5 @@
 (() => {
-  const WHATSAPP_NUMBER = '5534991029433';
+  const WHATSAPP_NUMBER = '5591981633202';
 
   const painSummaryMap = {
     whatsapp: 'Atendimento Lento no WhatsApp → Agente de IA 24h',
